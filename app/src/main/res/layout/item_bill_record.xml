@@ -1,0 +1,86 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="18dp"
+    android:background="@drawable/bg_summary_card"
+    android:elevation="3dp">
+
+    <!-- Hidden fields: retained for adapter compatibility -->
+    <TextView
+        android:id="@+id/tvRecordId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvRecordUnits"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvRecordTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvRecordRebate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"/>
+
+    <!-- Month -->
+    <TextView
+        android:id="@+id/tvRecordMonth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="January"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/ws_purple"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Final Cost Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FINAL COST"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"
+        android:letterSpacing="0.08"/>
+
+    <!-- Final Cost -->
+    <TextView
+        android:id="@+id/tvRecordFinal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RM 73.15"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_final_cost"
+        android:padding="14dp"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Helpful Instructions -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap to view details  •  Long press to delete"
+        android:textSize="11sp"
+        android:textColor="?attr/colorOnSurface"
+        android:alpha="0.7"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

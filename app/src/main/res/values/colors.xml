@@ -1,0 +1,23 @@
+
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- WattSnap Brand Colours -->
+    <color name="ws_purple">#B58AE8</color>
+    <color name="ws_red_dark">#FF4055</color>
+    <color name="ws_red_light">#E23A4B</color>
+
+    <!-- Dark Mode -->
+    <color name="ws_dark_background">#151519</color>
+    <color name="ws_dark_card">#24242A</color>
+    <color name="ws_dark_text">#FFFFFF</color>
+    <color name="ws_dark_secondary">#A7A7B0</color>
+
+    <!-- Light Mode -->
+    <color name="ws_light_background">#F3F4F7</color>
+    <color name="ws_light_card">#FFFFFF</color>
+    <color name="ws_light_text">#20212A</color>
+    <color name="ws_light_secondary">#777985</color>
+
+</resources>

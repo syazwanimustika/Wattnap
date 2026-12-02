@@ -1,0 +1,270 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Developer Profile -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DEVELOPER"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/ws_red_light"
+                android:letterSpacing="0.18"
+                android:layout_marginBottom="16dp"/>
+
+            <ImageView
+                android:id="@+id/imgDeveloper"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/developer_photo"
+                android:scaleType="centerCrop"
+                android:background="@drawable/bg_profile_circle"
+                android:clipToOutline="true"
+                android:contentDescription="Developer Picture"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nur Syaza Syazwani binti Mustika"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnBackground"
+                android:gravity="center"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student ID: 2024244226"
+                android:textSize="13sp"
+                android:textColor="?attr/colorOnBackground"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ICT602 - Mobile Technology and Development"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnBackground"
+                android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bachelor of Computer Science (Hons.) Netcentric Computing"
+                android:textSize="12sp"
+                android:textColor="?attr/colorOnBackground"
+                android:gravity="center"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- About WattSnap -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_about_card"
+            android:padding="20dp"
+            android:elevation="3dp"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About WattSnap"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/ws_purple"/>
+
+            <View
+                android:layout_width="42dp"
+                android:layout_height="3dp"
+                android:background="@color/ws_red_light"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="WattSnap helps users calculate and manage monthly electricity bills based on electricity usage and rebate."
+                android:textSize="14sp"
+                android:textColor="?attr/colorOnSurface"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="14dp"/>
+
+        </LinearLayout>
+
+        <!-- How to Use -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_about_card"
+            android:padding="20dp"
+            android:elevation="3dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="How to Use WattSnap"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/ws_purple"/>
+
+            <View
+                android:layout_width="42dp"
+                android:layout_height="3dp"
+                android:background="@color/ws_red_light"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select Month\nChoose the month for your electricity bill.\n\n2. Enter Electricity Usage\nEnter your electricity consumption in kWh (1–1000).\n\n3. Set Rebate\nChoose a rebate percentage between 0% and 5%.\n\n4. Calculate Bill\nTap Calculate to view your total charges and final cost.\n\n5. Manage Records\nTap View Records to view your saved bills. Select a record to edit or delete it. Use Clear to reset the form."
+                android:textSize="14sp"
+                android:textColor="?attr/colorOnSurface"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="14dp"/>
+
+        </LinearLayout>
+
+        <!-- Appearance Settings -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_about_card"
+            android:padding="20dp"
+            android:elevation="3dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Appearance Settings"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/ws_purple"/>
+
+            <View
+                android:layout_width="42dp"
+                android:layout_height="3dp"
+                android:background="@color/ws_red_light"
+                android:layout_marginTop="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvThemeLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Light Mode"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="?attr/colorOnSurface"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Switch between light and dark themes"
+                        android:textSize="12sp"
+                        android:textColor="?attr/colorOnSurface"
+                        android:layout_marginTop="4dp"/>
+
+                </LinearLayout>
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchTheme"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="false"
+                    android:contentDescription="Toggle Dark Mode"
+                    app:thumbTint="@color/ws_red_dark"
+                    app:trackTint="@color/ws_red_light"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Application Website -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_about_card"
+            android:padding="20dp"
+            android:elevation="3dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Application Website"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/ws_purple"/>
+
+            <View
+                android:layout_width="42dp"
+                android:layout_height="3dp"
+                android:background="@color/ws_red_light"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/tvWebsite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="https://github.com/yourusername/wattsnap"
+                android:textSize="14sp"
+                android:textColor="@color/ws_red_light"
+                android:autoLink="web"
+                android:linksClickable="true"
+                android:layout_marginTop="14dp"/>
+
+        </LinearLayout>
+
+        <!-- Copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WattSnap © 2026 | All Rights Reserved"
+            android:textSize="12sp"
+            android:textColor="?attr/colorOnBackground"
+            android:gravity="center"
+            android:padding="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
