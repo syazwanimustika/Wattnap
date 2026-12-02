@@ -246,7 +246,7 @@
                 android:id="@+id/tvWebsite"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="https://github.com/yourusername/wattsnap"
+                android:text="https://github.com/syazwanimustika/Wattnap"
                 android:textSize="14sp"
                 android:textColor="@color/ws_red_light"
                 android:autoLink="web"
